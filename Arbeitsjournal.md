@@ -1,2 +1,19 @@
 # Arbeitsjournal
-## Tag 1 (19.11.2020)
+
+## Woche 0 (12.11 - 19.11)
+
+- Thema bestimmen
+- Git(-Hub) Repository erstellen
+- Backlog erstellen
+- Grundstruktur für Projekt erstellen
+
+## Woche 1 (19.11 - 26.11)
+- Azure App Services erstellen (Frontend & Backend)
+- Azure Postgres Database erstellen
+- CI Build für Frontend & Backend erstellen(läuft nach Push auf beliebigen branch)
+- CD Build für Frontend & Backend erstellen(läuft nach Push auf master branch)
+- Master-Branch auf Github protecten (keine pushes auf master, pull requests müssen reviewed werden, build in pull requests müssen grün sein)
+- Postgres Engine in Backend einbinden
+- Docker Compose File erstellen, das Postgres startet, um lokal entwickeln zu können
+- Standard Landingpage von Angular entfernen
+- Erster Test-API-Call von Frontend ins Backend, um Verbindung auf prod zu testen

@@ -18,3 +18,9 @@
 - Standard Landingpage von Angular entfernen
 - Korrekte CORS-Header im Backend mitschicken
 - Erster Test-API-Call von Frontend ins Backend, um Verbindung auf prod zu testen
+
+## Woche 2 (26.11. - 03.12.)
+- API Schnittstellen besprochen
+- CI Build massiv beschleunigt
+- Frontend Planung Auflistung aller pages
+- Frontend erste Mockups(Home, Artist Detail, Konzert Detail)

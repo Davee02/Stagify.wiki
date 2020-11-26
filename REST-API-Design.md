@@ -6,6 +6,7 @@ Die folgenden Endpunkte werden benötigt:
 - Konzerte
   - Vorschläge für User lesen
   - Liste von allen lesen
+  - Konzerte von bestimmten Künstler lesen
   - Erstellen & Updaten (Künstler)
 - Künstler
   - Nach ID lesen

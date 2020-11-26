@@ -16,4 +16,5 @@
 - Postgres Engine in Backend einbinden
 - Docker Compose File erstellen, das Postgres startet, um lokal entwickeln zu können
 - Standard Landingpage von Angular entfernen
+- Korrekte CORS-Header im Backend mitschicken
 - Erster Test-API-Call von Frontend ins Backend, um Verbindung auf prod zu testen

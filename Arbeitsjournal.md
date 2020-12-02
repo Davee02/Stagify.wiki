@@ -23,4 +23,5 @@
 - API Schnittstellen besprochen
 - CI Build massiv beschleunigt
 - Frontend Planung Auflistung aller pages
-- Frontend erste Mockups(Home, Artist Detail, Konzert Detail)
+- Frontend erste Mockups (Home, Artist Detail, Konzert Detail)
+- Linterin CI für TypeScript und Python Files hinzugefügt

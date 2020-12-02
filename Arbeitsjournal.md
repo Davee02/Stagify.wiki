@@ -19,9 +19,14 @@
 - Korrekte CORS-Header im Backend mitschicken
 - Erster Test-API-Call von Frontend ins Backend, um Verbindung auf prod zu testen
 
-## Woche 2 (26.11. - 03.12.)
-- API Schnittstellen besprochen
+## Woche 2 (26.11 - 03.12)
+- API Endpoints besprochen
+- Mit Detailplanung der API begonnen
 - CI Build massiv beschleunigt
-- Frontend Planung Auflistung aller pages
+- Frontend Planung Auflistung aller Pages
 - Frontend erste Mockups (Home, Artist Detail, Konzert Detail)
-- Linterin CI für TypeScript und Python Files hinzugefügt
+- Linter in CI für TypeScript und Python Files hinzugefügt
+
+## Woche 3 (03.12 - 10.12)
+
+## Woche 4 (10.12 - 17.12)

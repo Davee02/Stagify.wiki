@@ -31,8 +31,7 @@
 ### Frontend
 - Navigation Bar design implementation
 - Home Page Design Implementation gestartet 
-> Problem dabei:
-> Banner zu breit
-> Was wird angezeigt falls nicht eingeloggt? 
+
+> Home Page redesign: Banner zu breit, nicht klar was anzeigen falls kein user angemeldet ist.
 
 ## Woche 4 (10.12 - 17.12)

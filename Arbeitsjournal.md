@@ -33,6 +33,6 @@
 - Home Page Design Implementation gestartet 
 > Problem dabei:
 > Banner zu breit
->  Was wird angezeigt falls nicht eingeloggt? 
+> Was wird angezeigt falls nicht eingeloggt? 
 
 ## Woche 4 (10.12 - 17.12)

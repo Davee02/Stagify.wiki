@@ -28,9 +28,9 @@
 - Linter in CI für TypeScript und Python Files hinzugefügt
 
 ## Woche 3 (03.12 - 10.12)
-###Frontend
--Navigation Bar design implementation
--Home Page Design Implementation gestartet - Redesign notwendig
+### Frontend
+- Navigation Bar design implementation
+- Home Page Design Implementation gestartet - Redesign notwendig
 > Problem dabei:
 > > Banner zu breit
 > > Was wird angezeigt falls nicht eingeloggt? 

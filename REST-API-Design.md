@@ -3,6 +3,7 @@
 ## Endpunkte
 
 Die folgenden Endpunkte werden benötigt:
+
 - Konzerte
   - Vorschläge für User lesen - GET /api/concerts/suggestions
   - Liste von allen lesen - GET /api/concerts/
@@ -26,6 +27,7 @@ Die folgenden Endpunkte werden benötigt:
 ## Properties
 
 Die Entitäten haben folgende Properties:
+
 - Konzert:
   - ID
   - Künstler ID
@@ -154,7 +156,10 @@ Die Entitäten haben folgende Properties:
 ```json
 {
     "displayname": "Concert #1",
-    "description": "Yay, Concert #1!"
+    "description": "Yay, Concert #1!",
+    "duration": 5000,
+    "startDateTime": "2020-12-12T15:00:00",
+    "artist": 1
 }
 ```
 
@@ -178,7 +183,10 @@ Die Entitäten haben folgende Properties:
     "id": 1,
     "displayname": "Concert #1",
     "description": "Yay, Concert #1!",
-    "artwork": "https://example.com/photo.png"
+    "artwork": "https://example.com/photo.png",
+    "duration": 6000,
+    "startDateTime": "2021-12-12T15:00:00Z",
+    "artist": 2
 }
 ```
 
@@ -196,13 +204,19 @@ Die Entitäten haben folgende Properties:
         "id": 1,
         "displayname": "Concert #1",
         "description": "Yay, Concert #1!",
-        "artwork": "https://example.com/photo1.png"
+        "artwork": "https://example.com/photo1.png",
+        "duration": 1000,
+        "startDateTime": "2020-12-12T15:00:00Z",
+        "artist": 1
     },
     {
         "id": 2,
         "displayname": "Concert #2",
         "description": "Yay, Concert #2!",
-        "artwork": "https://example.com/photo2.png"
+        "artwork": "https://example.com/photo2.png",
+        "duration": 6000,
+        "startDateTime": "2021-12-12T15:00:00Z",
+        "artist": 2
     }
 ]
 ```
@@ -224,13 +238,19 @@ Momentan werden einfach zufällige Konzerte von der Datenbank gelesen. In Zukunf
         "id": 1,
         "displayname": "Concert #1",
         "description": "Yay, Concert #1!",
-        "artwork": "https://example.com/photo1.png"
+        "artwork": "https://example.com/photo1.png",
+        "duration": 6000,
+        "startDateTime": "2021-12-12T15:00:00Z",
+        "artist": 2
     },
     {
         "id": 5,
         "displayname": "Concert #5",
         "description": "Yay, Concert #5!",
-        "artwork": "https://example.com/photo5.png"
+        "artwork": "https://example.com/photo5.png",
+        "duration": 1000,
+        "startDateTime": "2010-12-12T15:00:00Z",
+        "artist": 4
     }
 ]
 ```
@@ -240,14 +260,22 @@ Momentan werden einfach zufällige Konzerte von der Datenbank gelesen. In Zukunf
 `PUT /api/concerts/{concertId}/`
 
 **Request body:**
-Photo you want to set in form-data with key `artwork`
+```json
+{
+    "displayname": "Concert #1",
+    "description": "Yay, Concert #1!",
+    "artwork": "https://example.com/photo1.png",
+    "duration": 6000,
+    "startDateTime": "2021-12-12T15:00:00Z",
+    "artist": 2
+}
+```
 
 **Response:**
 ```json
-    {
-        "displayname": "New Concert #5",
-        "description": "Yay, New Concert #5!",
-    }
+{
+    "message": "Status message"
+}
 ```
 
 #### Bannerfoto setzen

@@ -31,6 +31,10 @@
 ### Frontend
 - Navigation Bar design implementation
 - Home Page Design Implementation gestartet 
+- Überflüssige Admin Page von Django entfernt
+- Authentifizuerung in Backend implementiert (registrieren, anmelden, userinfo abrufen, abmelden)
+- Debug Mode im Backend über Environment Variable konfigurierbar machen
+- Model und API Endpunkte für Konzerte erstellt (inkl. File Upload auf Azure Blob Storage)
 
 > Home Page redesign: Banner zu breit, nicht klar was anzeigen falls kein user angemeldet ist.
 

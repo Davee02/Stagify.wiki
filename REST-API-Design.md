@@ -10,7 +10,7 @@ Die folgenden Endpunkte werden benötigt:
   - Erstellen - POST /api/concerts/
   - Nach ID abrufen - GET /api/concerts/{concertId}
   - Updaten - PUT /api/concerts/{concertId}
-  - Bannerfoto setzen - POST /api/concerts/{concertId}/artwork
+  - Bannerfoto setzen - PUT /api/concerts/{concertId}/artwork
 - Künstler
   - Nach ID lesen - GET /api/artists/{artistId}
   - Nach Suchbegriff lesen - GET /api/artists/search/{searchKeyword}
@@ -51,18 +51,20 @@ Die Entitäten haben folgende Properties:
 
 #### Registrieren
 
-POST /api/user/register
+`POST /api/user/register`
 
-Request body:
+**Request body:**
 ```json
 {
     "username": "username",
     "password": "password",
-    "email": "email@example.com"
+    "email": "email@example.com",
+    "firstname": "firstname",
+    "lastname": "lastname"
 }
 ```
 
-Response:
+**Response:**
 ```json
 {
     "message": "Status message"
@@ -71,9 +73,9 @@ Response:
 
 #### Anmelden
 
-POST /api/user/login
+`POST /api/user/login`
 
-Request body:
+**Request body:**
 ```json
 {
     "username": "username",
@@ -81,7 +83,7 @@ Request body:
 }
 ```
 
-Response:
+**Response:**
 ```json
 {
     "message": "Status message"
@@ -90,12 +92,12 @@ Response:
 
 #### Abmelden
 
-POST /api/user/logout
+`POST /api/user/logout`
 
-Request body:
+**Request body:**
 `empty`
 
-Response:
+**Response:**
 ```json
 {
     "message": "Status message"
@@ -104,34 +106,38 @@ Response:
 
 #### Eigene Userdetails abrufen
 
-GET /api/user/
+`GET /api/user/`
 
-Request body:
+**Request body:**
 `empty`
 
-Response:
+**Response:**
 ```json
 {
     "id": 1,
     "email": "email@example.com",
-    "username": "username"
+    "username": "username",
+    "firstname": "firstname",
+    "lastname": "lastname"
 }
 ```
 
 #### Eigene Userdetails updaten
 
-PUT /api/user/
+`PUT /api/user/`
 
-Request body:
+**Request body:**
 ```json
 {
     "username": "username",
     "password": "password",
-    "email": "email@example.com"
+    "email": "email@example.com",
+    "firstname": "firstname",
+    "lastname": "lastname"
 }
 ```
 
-Response:
+**Response:**
 ```json
 {
     "message": "Status message"
@@ -142,9 +148,9 @@ Response:
 
 #### Erstellen
 
-PUT /api/concerts/
+`POST /api/concerts/`
 
-Request body:
+**Request body:**
 ```json
 {
     "displayname": "Concert #1",
@@ -152,7 +158,7 @@ Request body:
 }
 ```
 
-Response:
+**Response:**
 ```json
 {
     "message": "Status message"
@@ -161,12 +167,12 @@ Response:
 
 #### Nach ID abrufen
 
-GET /api/concerts/{concertId}
+`GET /api/concerts/{concertId}`
 
-Request body:
+**Request body:**
 `empty`
 
-Response:
+**Response:**
 ```json
 {
     "id": 1,
@@ -176,14 +182,82 @@ Response:
 }
 ```
 
-#### Bannerfoto setzen
+#### Alle abrufen
 
-POST /api/concerts/{concertId}/artwork
+`GET /api/concerts/`
 
-Request body:
+**Request body:**
+`empty`
+
+**Response:**
+```json
+[
+    {
+        "id": 1,
+        "displayname": "Concert #1",
+        "description": "Yay, Concert #1!",
+        "artwork": "https://example.com/photo1.png"
+    },
+    {
+        "id": 2,
+        "displayname": "Concert #2",
+        "description": "Yay, Concert #2!",
+        "artwork": "https://example.com/photo2.png"
+    }
+]
+```
+
+#### Suggestions für eigenen User abrufen
+
+`GET /api/concerts/suggestions?count=10`
+
+Wenn Query-Parameter `count` nicht mitgegeben wird, wird der Standardwert `5` genommen.
+Momentan werden einfach zufällige Konzerte von der Datenbank gelesen. In Zukunft wird noch ein Algorithmus entwickelt, der konkrete Empfehlungen für den User erstellt.
+
+**Request body:**
+`empty`
+
+**Response:**
+```json
+[
+    {
+        "id": 1,
+        "displayname": "Concert #1",
+        "description": "Yay, Concert #1!",
+        "artwork": "https://example.com/photo1.png"
+    },
+    {
+        "id": 5,
+        "displayname": "Concert #5",
+        "description": "Yay, Concert #5!",
+        "artwork": "https://example.com/photo5.png"
+    }
+]
+```
+
+#### Konzert updaten
+
+`PUT /api/concerts/{concertId}/`
+
+**Request body:**
 Photo you want to set in form-data with key `artwork`
 
-Response:
+**Response:**
+```json
+    {
+        "displayname": "New Concert #5",
+        "description": "Yay, New Concert #5!",
+    }
+```
+
+#### Bannerfoto setzen
+
+`PUT /api/concerts/{concertId}/artwork`
+
+**Request body:**
+Photo you want to set in form-data with key `artwork`
+
+**Response:**
 ```json
 {
     "message": "Status message"

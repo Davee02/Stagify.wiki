@@ -8,6 +8,7 @@
 - Grundstruktur für Projekt erstellen
 
 ## Woche 1 (19.11 - 26.11)
+
 - Azure App Services erstellen (Frontend & Backend)
 - Azure Postgres Database erstellen
 - CI Build für Frontend & Backend erstellen(läuft nach Push auf beliebigen branch)
@@ -20,6 +21,7 @@
 - Erster Test-API-Call von Frontend ins Backend, um Verbindung auf prod zu testen
 
 ## Woche 2 (26.11 - 03.12)
+
 - API Endpoints besprochen
 - Mit Detailplanung der API begonnen
 - CI Build massiv beschleunigt
@@ -28,7 +30,7 @@
 - Linter in CI für TypeScript und Python Files hinzugefügt
 
 ## Woche 3 (03.12 - 10.12)
-### Frontend
+
 - Navigation Bar design implementation
 - Home Page Design Implementation gestartet 
 - Überflüssige Admin Page von Django entfernt
@@ -39,3 +41,8 @@
 > Home Page redesign: Banner zu breit, nicht klar was anzeigen falls kein user angemeldet ist.
 
 ## Woche 4 (10.12 - 17.12)
+
+- Weitere Punkte zur Dokumentation hinzugefügt
+- Readme erweitert (How To Debug)
+- Vor- und Nachname zum User Model hinzugefügt
+- Weitere API-Endpunkte umgesetzt (alle Konzerte lesen, Konzertvorschläge für User bekommen, Künstler erstellen)

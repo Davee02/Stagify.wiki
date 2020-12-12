@@ -1,0 +1,7 @@
+# Kurzfassung
+
+## Ausgangssituation
+
+## Umsetzung
+
+## Ergebnis

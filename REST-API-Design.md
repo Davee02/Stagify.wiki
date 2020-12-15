@@ -34,7 +34,8 @@ Die Entitäten haben folgende Properties:
   - Bezeichnung
   - Beschreibung
   - Bannerfoto (Link zu Blob storage)
-  - Start- & End-Zeitpunkt
+  - Startzeitpunkt
+  - Dauer
   - Status (Waiting & Running)
   - Kaufstatus (Gekauft oder nicht gekauft) für User
 - Künstler

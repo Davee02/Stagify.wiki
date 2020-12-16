@@ -46,3 +46,4 @@
 - Readme erweitert (How To Debug)
 - Vor- und Nachname zum User Model hinzugefügt
 - Weitere API-Endpunkte umgesetzt (alle Konzerte lesen, Konzertvorschläge für User bekommen, Künstler erstellen)
+- Frontend Registrierung/Anmeldung umgesetzt - braucht noch State management, um zu schauen, ob user eingeloggt ist

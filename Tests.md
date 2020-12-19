@@ -5,14 +5,19 @@ Die Tests werden automatisch bei jedem Push in das Repo in der CI-Pipeline ausge
 
 Die Tests können mit folgenden Commands lokal usgeführt werden:
 
-## Backend
+**Backend**
 
 ```shell
 python manage.py test
 ```
 
-## Frontend
+**Frontend**
 
 ```shell
 npm test
 ```
+
+## Performance Tests
+
+Wir verzichten auf das Erstellen und Durchführen von Performance Tests, da wir dies als nicht sinnvoll erachten. Unser Backend dient vor allem als einfache CRUD-API. Das Testen der Performance dieser würde uns nichts bringen, da wir diese Operationen nicht wirkich schneller machen könnten.
+Das Speichern und Laden von Blob Dateien und das Bereitstellen von Live-Streams wird durch Microsoft-Azure übernommen und über deren Performance haben wir keinen Einfluss.

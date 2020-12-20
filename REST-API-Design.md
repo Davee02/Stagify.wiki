@@ -37,7 +37,6 @@ Die Entitäten haben folgende Properties:
   - Bannerfoto (Link zu Blob storage)
   - Startzeitpunkt
   - Dauer
-  - Status (Waiting & Running)
   - Kaufstatus (Gekauft oder nicht gekauft) für User
 - Künstler
   - ID
@@ -188,13 +187,9 @@ Die Entitäten haben folgende Properties:
     "artwork": "https://example.com/photo.png",
     "duration": 6000,
     "startDateTime": "2021-12-12T15:00:00Z",
-    "artist": 2,
-    "state": 0
+    "artist": 2
 }
 ```
-
-**State 0** = Waiting
-**State 1** = Running
 
 #### Alle abrufen
 
@@ -213,8 +208,7 @@ Die Entitäten haben folgende Properties:
         "artwork": "https://example.com/photo1.png",
         "duration": 1000,
         "startDateTime": "2020-12-12T15:00:00Z",
-        "artist": 1,
-        "state": 0
+        "artist": 1
     },
     {
         "id": 2,
@@ -223,8 +217,7 @@ Die Entitäten haben folgende Properties:
         "artwork": "https://example.com/photo2.png",
         "duration": 6000,
         "startDateTime": "2021-12-12T15:00:00Z",
-        "artist": 2,
-        "state": 1
+        "artist": 2
     }
 ]
 ```
@@ -249,8 +242,7 @@ Momentan werden einfach zufällige Konzerte von der Datenbank gelesen. In Zukunf
         "artwork": "https://example.com/photo1.png",
         "duration": 6000,
         "startDateTime": "2021-12-12T15:00:00Z",
-        "artist": 2,
-        "state": 0
+        "artist": 2
     },
     {
         "id": 5,
@@ -259,8 +251,7 @@ Momentan werden einfach zufällige Konzerte von der Datenbank gelesen. In Zukunf
         "artwork": "https://example.com/photo5.png",
         "duration": 1000,
         "startDateTime": "2010-12-12T15:00:00Z",
-        "artist": 4,
-        "state": 1
+        "artist": 4
     }
 ]
 ```
@@ -277,8 +268,7 @@ Momentan werden einfach zufällige Konzerte von der Datenbank gelesen. In Zukunf
     "artwork": "https://example.com/photo1.png",
     "duration": 6000,
     "startDateTime": "2021-12-12T15:00:00Z",
-    "artist": 2,
-    "state": 1
+    "artist": 2
 }
 ```
 
@@ -320,8 +310,7 @@ Photo you want to set in form-data with key `artwork`
         "artwork": "https://example.com/photo1.png",
         "duration": 1000,
         "startDateTime": "2020-12-12T15:00:00Z",
-        "artist": 1,
-        "state": 0
+        "artist": 1
     },
     {
         "id": 2,
@@ -330,8 +319,7 @@ Photo you want to set in form-data with key `artwork`
         "artwork": "https://example.com/photo2.png",
         "duration": 6000,
         "startDateTime": "2021-12-12T15:00:00Z",
-        "artist": 1,
-        "state": 1
+        "artist": 1
     }
 ]
 ```

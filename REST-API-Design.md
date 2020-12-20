@@ -11,12 +11,12 @@ Die folgenden Endpunkte werden benötigt:
   - Erstellen - POST /api/concerts/
   - Nach ID abrufen - GET /api/concerts/{concertId}
   - Updaten - PUT /api/concerts/{concertId}
-  - Bannerfoto setzen - PUT /api/concerts/{concertId}/artwork
+  - Bannerfoto setzen - POST /api/concerts/{concertId}/artwork
 - Künstler
   - Nach ID lesen - GET /api/artists/{artistId}
   - Alle lesen - GET /api/artists/{artistId}
   - Nach Suchbegriff lesen - GET /api/artists/search/{searchKeyword}
-  - Foto setzen - PUT /api/artists/avatar
+  - Avatar setzen - POST /api/artists/avatar
   - Updaten - PUT /api/artists/
 - Authentifizierung
   - Registrieren - POST /api/user/register
@@ -291,7 +291,7 @@ Momentan werden einfach zufällige Konzerte von der Datenbank gelesen. In Zukunf
 
 #### Bannerfoto setzen
 
-`PUT /api/concerts/{concertId}/artwork`
+`POST /api/concerts/{concertId}/artwork`
 
 **Request body:**
 Photo you want to set in form-data with key `artwork`

@@ -159,8 +159,7 @@ Die Entitäten haben folgende Properties:
     "displayname": "Concert #1",
     "description": "Yay, Concert #1!",
     "duration": 5000,
-    "startDateTime": "2020-12-12T15:00:00",
-    "artist": 1
+    "startDateTime": "2020-12-12T15:00:00"
 }
 ```
 
@@ -267,8 +266,7 @@ Momentan werden einfach zufällige Konzerte von der Datenbank gelesen. In Zukunf
     "description": "Yay, Concert #1!",
     "artwork": "https://example.com/photo1.png",
     "duration": 6000,
-    "startDateTime": "2021-12-12T15:00:00Z",
-    "artist": 2
+    "startDateTime": "2021-12-12T15:00:00Z"
 }
 ```
 

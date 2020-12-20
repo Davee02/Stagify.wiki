@@ -14,7 +14,7 @@ Die folgenden Endpunkte werden benötigt:
   - Bannerfoto setzen - POST /api/concerts/{concertId}/artwork
 - Künstler
   - Nach ID lesen - GET /api/artists/{artistId}
-  - Alle lesen - GET /api/artists/{artistId}
+  - Alle lesen - GET /api/artists/
   - Nach Suchbegriff lesen - GET /api/artists/search/{searchKeyword}
   - Avatar setzen - POST /api/artists/avatar
   - Updaten - PUT /api/artists/

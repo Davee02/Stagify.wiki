@@ -16,7 +16,7 @@ Die folgenden Endpunkte werden benötigt:
   - Nach ID lesen - GET /api/artists/{artistId}
   - Alle lesen - GET /api/artists/{artistId}
   - Nach Suchbegriff lesen - GET /api/artists/search/{searchKeyword}
-  - Foto setzen - PUT /api/artists/photo
+  - Foto setzen - PUT /api/artists/avatar
   - Updaten - PUT /api/artists/
 - Authentifizierung
   - Registrieren - POST /api/user/register

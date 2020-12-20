@@ -4,6 +4,12 @@
 
 Die folgenden Endpunkte werden benötigt:
 
+- Authentifizierung
+  - Registrieren - POST /api/user/register
+  - Anmelden - POST /api/user/login
+  - Abmelden - POST /api/user/logout
+  - Eigene Userdetails abrufen - GET /api/user/
+  - Eigene Userdetails updaten - PUT /api/user/
 - Konzerte
   - Vorschläge für User lesen - GET /api/concerts/suggestions
   - Liste von allen lesen - GET /api/concerts/
@@ -18,17 +24,16 @@ Die folgenden Endpunkte werden benötigt:
   - Nach Suchbegriff lesen - GET /api/artists/search/{searchKeyword}
   - Avatar setzen - POST /api/artists/avatar
   - Updaten - PUT /api/artists/
-- Authentifizierung
-  - Registrieren - POST /api/user/register
-  - Anmelden - POST /api/user/login
-  - Abmelden - POST /api/user/logout
-  - Eigene Userdetails abrufen - GET /api/user/
-  - Eigene Userdetails updaten - PUT /api/user/
+  - Erstellen - POST /api/artists/
 
 ## Properties
 
 Die Entitäten haben folgende Properties:
 
+- Userdetails
+  - E-Mail Adresse
+  - Benutzername
+  - Vor- und Nachname
 - Konzert:
   - ID
   - Künstler ID
@@ -43,12 +48,12 @@ Die Entitäten haben folgende Properties:
   - Bezeichnung
   - Beschreibung
   - Foto (Link zu Blob storage)
-- Userdetails
-  - E-Mail Adresse
-  - Benutzername
-  - Vor- und Nachname
-
+  
 ## Schemata
+
+! = Endpunkt benötigt Authentifizierung (normaler User)
+!! = Endpunkt benötigt Authentifizierung (Artist User)
+!! = Endpunkt benötigt Authentifizierung (Admin User)
 
 ### Authentifizierung
 
@@ -93,7 +98,7 @@ Die Entitäten haben folgende Properties:
 }
 ```
 
-#### Abmelden
+#### Abmelden (!)
 
 `POST /api/user/logout`
 
@@ -107,7 +112,7 @@ Die Entitäten haben folgende Properties:
 }
 ```
 
-#### Eigene Userdetails abrufen
+#### Eigene Userdetails abrufen (!)
 
 `GET /api/user/`
 
@@ -125,7 +130,7 @@ Die Entitäten haben folgende Properties:
 }
 ```
 
-#### Eigene Userdetails updaten
+#### Eigene Userdetails updaten (!)
 
 `PUT /api/user/`
 
@@ -149,7 +154,7 @@ Die Entitäten haben folgende Properties:
 
 ### Konzerte
 
-#### Erstellen
+#### Erstellen (!!)
 
 `POST /api/concerts/`
 
@@ -221,7 +226,7 @@ Die Entitäten haben folgende Properties:
 ]
 ```
 
-#### Suggestions für eigenen User abrufen
+#### Suggestions für eigenen User abrufen (!)
 
 `GET /api/concerts/suggestions?count=10`
 
@@ -255,7 +260,7 @@ Momentan werden einfach zufällige Konzerte von der Datenbank gelesen. In Zukunf
 ]
 ```
 
-#### Konzert updaten
+#### Konzert updaten (!!)
 
 `PUT /api/concerts/{concertId}/`
 
@@ -277,7 +282,7 @@ Momentan werden einfach zufällige Konzerte von der Datenbank gelesen. In Zukunf
 }
 ```
 
-#### Bannerfoto setzen
+#### Bannerfoto setzen (!!)
 
 `POST /api/concerts/{concertId}/artwork`
 
@@ -320,4 +325,126 @@ Photo you want to set in form-data with key `artwork`
         "artist": 1
     }
 ]
+```
+
+### Künstler
+
+#### Nach ID lesen
+
+`GET /api/artists/{artistId}`
+
+**Request body:**
+`empty`
+
+**Response:**
+```json
+{
+    "id": 5,
+    "displayname": "Justin",
+    "description": "Is really cool",
+    "avatar": "https://example.com/photo2.png"
+}
+```
+
+#### Alle lesen
+
+`GET /api/artists/`
+
+**Request body:**
+`empty`
+
+**Response:**
+```json
+[
+    {
+        "id": 5,
+        "displayname": "Justin",
+        "description": "Is really cool",
+        "avatar": "https://example.com/photo2.png"
+    },
+    {
+        "id": 6,
+        "displayname": "Justin 2",
+        "description": "Is really cool 2",
+        "avatar": "https://example.com/photo3.png"
+    }
+]
+```
+
+#### Nach Suchbegriff lesen
+
+`GET /api/artists/search/{searchKeyword}`
+
+**Request body:**
+`empty`
+
+**Response:**
+```json
+[
+    {
+        "id": 5,
+        "displayname": "Justin",
+        "description": "Is really cool",
+        "avatar": "https://example.com/photo2.png"
+    },
+    {
+        "id": 6,
+        "displayname": "Justin 2",
+        "description": "Is really cool 2",
+        "avatar": "https://example.com/photo3.png"
+    }
+]
+```
+
+#### Avatar setzen (!!)
+
+`POST /api/artists/avatar`
+
+**Request body:**
+Photo you want to set in form-data with key `avatar`
+
+**Response:**
+```json
+{
+    "message": "Status message"
+}
+```
+
+#### Updaten (!!)
+
+`PUT /api/artists/`
+
+**Request body:**
+```json
+{
+    "displayname": "Justin",
+    "description": "Is really cool"
+}
+```
+
+**Response:**
+```json
+{
+    "message": "Status message"
+}
+```
+
+#### Erstellen (!!!)
+
+`PUT /api/artists/`
+
+**Request body:**
+```json
+{
+    "displayname": "Justin",
+    "description": "Is really cool",
+    "userId": 3
+}
+```
+
+**Response:**
+```json
+{
+    "message": "Status message"
+}
 ```

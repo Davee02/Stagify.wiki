@@ -32,8 +32,7 @@ Damit keine ungültigen Daten gespeichert werden, müssen diese sowohl client- a
 - Description: nicht leer
 - Duration: integer, grösser als 0
 - StartDateTime: datetime im format "yyyy-MM-ddTHH\\:mm\\:ss" (2008-09-22T13:57:31)
-- Artist: integet, grösser als 0 (Zus. im Backend: artist mit dieser ID existiert) 
-- State: 0 oder 1
+- Artist: integer, grösser als 0 (Zus. im Backend: artist mit dieser ID existiert) 
 
 ### Künstler
 

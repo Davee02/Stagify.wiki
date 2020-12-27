@@ -4,8 +4,13 @@
 
 Um die verschiedenen Akteure und deren Ansprüche an die Software zu visualisieren, haben wir ein Use-Case Diagramm erstellt.
 
-
 ![Use-Case Diagramm](https://user-images.githubusercontent.com/33126037/102699344-35a2c080-4244-11eb-8d22-d83123d7fc9f.png)
+
+## Teilsysteme
+
+Stagify besteht aus mehreren Teilsystemen.
+Der reguläre User interagiert ausschliesslich über das Web-Frontend mit dem System. Das Frontend wiederum kommuniziert über eine REST-API mit dem Backend, das auf Microsoft Azure gehostet wird. Auch die Datenbank, die vom Backend für das Speichern und Abrufen benötigt wird, läuft auf Azure. Weiter verwenden wir noch weitere Azure-Services, um beispielsweise Bilder abzuspeichern oder um Videos zu streamen.
+Der Stagify-Administrator hat direkten Zugriff auf das Backend. Er kann beispielsweise die Datenbank migrieren oder zusätzliche Umgebungsvariablen setzen.
 
 ## Daten-Validierungen
 

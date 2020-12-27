@@ -1,1 +1,4 @@
 # Reflexion
+
+Zu Beginn des Projektes waren wir sehr motiviert, das PRodukt Stagify umzusetzen. Wir merkten aber schon bald, dass wir uns für die vorgegebene Zeit sehr viel vorgenommen haben. Wir planten sehr viele Features umzusetzen. Ausserdem haben wir uns entschieden, für das Backend die Programmiersprache Python und das Framework Django zu benutzen. Weder Noah noch David hatten sonderlich viel Erfahrung mit diesen Technologien. In späteren Projekten würden wir uns auf eine uns bekanntere Technologie w.z.B. ASP.Net Core stützen, damit wir nicht noch eine komplett neue lernen müssen.
+Unsere Motivation sank in den ersten Wochen einiges, als wir merkten, dass wir mit dem Umsetzen der Features nicht nachkamen. Ausserdem hatten wird bis dahin die Dokumentation völlig vernachlässigt. Zum Glück konnten wir beide Dinge in den Weihnachtsferien nachholen. So stieg auch die Motivation wieder, als wir sahen, was wir alles schon erreicht hatten.

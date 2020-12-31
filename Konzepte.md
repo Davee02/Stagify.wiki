@@ -41,6 +41,22 @@ Wir haben uns schon während der konzeptionellen Arbeit, also noch vor dem Umset
   - [Azure Blob Storage](https://azure.microsoft.com/en-us/services/storage/blobs/) für Speichern von Bilder
   - [Azure Media Services](https://azure.microsoft.com/en-us/services/media-services/) für Livestream-Funktionalität
 
+## Mockups
+
+Wir haben uns ausserdem Gedanken gemacht, welche Informationen der User im Frontend zu sehen bekommt und wie das grobe Layout aussehen soll. Um diese Punkte zu visualisieren, wurden Mockups erstellt. Diese sind im Repository im Ordner [files/mockups](../../blob/master/files/mockups/) zu finden.
+
+### Home-Page
+
+![Mockup von Home-Page](https://github.com/Davee02/Stagify/blob/master/files/mockups/Home.png)
+
+### Konzert-Detail-Page
+
+![Mockup von Konzert-Detail-Page](https://github.com/Davee02/Stagify/blob/master/files/mockups/ConcertDetails.png)
+
+### Künstler-Detail-Page
+
+![Mockup von Künstler-Detail-Page](https://github.com/Davee02/Stagify/blob/master/files/mockups/ArtistDetails.png)
+
 ## Daten-Validierungen
 
 Damit keine ungültigen Daten gespeichert werden, müssen diese sowohl client- als auch serverseitig validiert werden. Die folgenden Sachen sollen validiert werden:

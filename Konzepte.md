@@ -14,10 +14,6 @@ Der Stagify-Administrator hat direkten Zugriff auf das Backend. Er kann beispiel
 
 ![Diagramm mit Teilsystemen](https://user-images.githubusercontent.com/33126037/103178478-5fcb3280-4883-11eb-8e5b-595ecc9475ae.png)
 
-## Daten-Validierungen
-
-Damit keine ungültigen Daten gespeichert werden, müssen diese sowohl client- als auch serverseitig validiert werden. Die folgenden Sachen sollen validiert werden:
-
 ## Tools & Technologien
 
 Wir haben uns schon während der konzeptionellen Arbeit, also noch vor dem Umsetzen, geeinigt, welche Technologien und Tools wir verwenden wollen.
@@ -43,6 +39,9 @@ Wir haben uns schon während der konzeptionellen Arbeit, also noch vor dem Umset
   - [Azure Blob Storage](https://azure.microsoft.com/en-us/services/storage/blobs/) für Speichern von Bilder
   - [Azure Media Services](https://azure.microsoft.com/en-us/services/media-services/) für Livestream-Funktionalität
 
+## Daten-Validierungen
+
+Damit keine ungültigen Daten gespeichert werden, müssen diese sowohl client- als auch serverseitig validiert werden. Die folgenden Sachen sollen validiert werden:
 
 ### User-Details
 

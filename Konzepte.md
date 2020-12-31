@@ -18,6 +18,32 @@ Der Stagify-Administrator hat direkten Zugriff auf das Backend. Er kann beispiel
 
 Damit keine ungültigen Daten gespeichert werden, müssen diese sowohl client- als auch serverseitig validiert werden. Die folgenden Sachen sollen validiert werden:
 
+## Tools & Technologien
+
+Wir haben uns schon während der konzeptionellen Arbeit, also noch vor dem Umsetzen, geeinigt, welche Technologien und Tools wir verwenden wollen.
+
+**Technologien**:
+- Backend:
+  - [Python 3](https://www.python.org/) als Programmiersprache
+  - [Django](https://www.djangoproject.com/) als Web Framework
+  - [Postgres](https://www.postgresql.org/) als relationale Datenbank
+- Frontend:
+  - [TypeScript](https://www.typescriptlang.org/) als Programmiersprache
+  - [Angular](https://angular.io/) als UI Framework
+
+**Tools**:
+- Developing & Debugging:
+  - [Docker](https://www.docker.com/) und [Docker Compose](https://docs.docker.com/compose/) zum Postgres lokal laufen zu lassen
+  - [Visual Studio Code](https://code.visualstudio.com/) als Code Editor / IDE
+  - Diverse Visual Studio Code Extensions (diese werden beim Öffnen des Projekt-Ordners in VSCode als empfohlene Extensions angezeigt)
+  - [Postman](https://www.postman.com/) um HTTP-REST Calls abzusetzen
+- Hosting:
+  - 2x [Azure App Service](https://azure.microsoft.com/en-us/services/app-service/) für Hosting von Frontend & Backend
+  - [Azure PostgreSQL Database](https://azure.microsoft.com/en-us/services/postgresql/) für Datenbank
+  - [Azure Blob Storage](https://azure.microsoft.com/en-us/services/storage/blobs/) für Speichern von Bilder
+  - [Azure Media Services](https://azure.microsoft.com/en-us/services/media-services/) für Livestream-Funktionalität
+
+
 ### User-Details
 
 - **Username**: nicht leer (Zus. im Backend: kein anderer User mit selbem Username existiert)

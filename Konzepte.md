@@ -14,6 +14,8 @@ Der Stagify-Administrator hat direkten Zugriff auf das Backend. Er kann beispiel
 
 ![Diagramm mit Teilsystemen](https://user-images.githubusercontent.com/33126037/103178478-5fcb3280-4883-11eb-8e5b-595ecc9475ae.png)
 
+**Hinweis**: Welche Azure Services genau verwendet werden wird im nächsten Abschnitt "Tools & Technologien" erläutert.
+
 ## Tools & Technologien
 
 Wir haben uns schon während der konzeptionellen Arbeit, also noch vor dem Umsetzen, geeinigt, welche Technologien und Tools wir verwenden wollen.

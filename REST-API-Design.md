@@ -126,7 +126,8 @@ Die Entitäten haben folgende Properties:
     "email": "email@example.com",
     "username": "username",
     "firstname": "firstname",
-    "lastname": "lastname"
+    "lastname": "lastname",
+    "artistId": null
 }
 ```
 
@@ -191,7 +192,9 @@ Die Entitäten haben folgende Properties:
     "artwork": "https://example.com/photo.png",
     "duration": 6000,
     "startDateTime": "2021-12-12T15:00:00Z",
-    "artist": 2
+    "artistId": 2,
+    "artistDisplayname": "Justin 3",
+    "artistAvatar": ""
 }
 ```
 
@@ -212,7 +215,9 @@ Die Entitäten haben folgende Properties:
         "artwork": "https://example.com/photo1.png",
         "duration": 1000,
         "startDateTime": "2020-12-12T15:00:00Z",
-        "artist": 1
+        "artistId": 1,
+        "artistDisplayname": "Justin 1",
+        "artistAvatar": ""
     },
     {
         "id": 2,
@@ -221,12 +226,14 @@ Die Entitäten haben folgende Properties:
         "artwork": "https://example.com/photo2.png",
         "duration": 6000,
         "startDateTime": "2021-12-12T15:00:00Z",
-        "artist": 2
+        "artistId": 2,
+        "artistDisplayname": "Justin 3",
+        "artistAvatar": ""
     }
 ]
 ```
 
-#### Suggestions für eigenen User abrufen (!)
+#### Suggestions für eigenen User abrufen
 
 `GET /api/concerts/suggestions?count=10`
 
@@ -246,7 +253,9 @@ Momentan werden einfach zufällige Konzerte von der Datenbank gelesen. In Zukunf
         "artwork": "https://example.com/photo1.png",
         "duration": 6000,
         "startDateTime": "2021-12-12T15:00:00Z",
-        "artist": 2
+        "artistId": 2,
+        "artistDisplayname": "Justin 3",
+        "artistAvatar": ""
     },
     {
         "id": 5,
@@ -255,7 +264,9 @@ Momentan werden einfach zufällige Konzerte von der Datenbank gelesen. In Zukunf
         "artwork": "https://example.com/photo5.png",
         "duration": 1000,
         "startDateTime": "2010-12-12T15:00:00Z",
-        "artist": 4
+        "artistId": 4,
+        "artistDisplayname": "Justin 3",
+        "artistAvatar": ""
     }
 ]
 ```

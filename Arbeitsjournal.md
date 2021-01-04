@@ -47,3 +47,11 @@
 - Vor- und Nachname zum User Model hinzugefügt
 - Weitere API-Endpunkte umgesetzt (alle Konzerte lesen, Konzertvorschläge für User bekommen, Künstler erstellen)
 - Frontend Registrierung/Anmeldung umgesetzt - braucht noch State management, um zu schauen, ob user eingeloggt ist
+
+## Schulferien
+
+- Grosse Teile der PA-Dokumentation umgesetzt
+- Logo erstellt
+- Alle restlichen REST-Endpoints im Backend erstellt
+- Tests im Backend erstellt
+- Weiterarbeit im Frontend (Home-Page, Registrierung & Login, User-Page)

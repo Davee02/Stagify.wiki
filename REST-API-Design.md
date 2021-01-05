@@ -18,6 +18,8 @@ Die folgenden Endpunkte werden benötigt:
   - Nach ID abrufen - GET /api/concerts/{concertId}
   - Updaten - PUT /api/concerts/{concertId}
   - Bannerfoto setzen - POST /api/concerts/{concertId}/artwork
+  - Ticket kaufen - POST /api/concerts/{concertId}/tickets/
+  - Ticketstatus abrufen (gekauft oder nicht gekauft) - GET /api/concerts/{concertId}/tickets/
 - Künstler
   - Nach ID lesen - GET /api/artists/{artistId}
   - Alle lesen - GET /api/artists/
@@ -336,6 +338,38 @@ Photo you want to set in form-data with key `artwork`
         "artist": 1
     }
 ]
+```
+
+#### Ticket kaufen
+
+`POST /api/concerts/{concertId}/tickets/`
+
+**Request body:**
+```json
+{
+    "sendConfirmationEmail": true // oder false
+}
+```
+
+**Response:**
+```json
+{
+    "message": "Status message"
+}
+```
+
+#### Ticketstatus abrufen (gekauft oder nicht gekauft)
+
+`GET /api/concerts/{concertId}/tickets/`
+
+**Request body:**
+`empty`
+
+**Response:**
+```json
+{
+    "ticketCount": 1 // bei ticketCount = 0 hat der User noch kein Ticket für dieses Konzert gekauft
+}
 ```
 
 ### Künstler

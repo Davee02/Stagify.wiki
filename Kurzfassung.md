@@ -12,3 +12,5 @@ Zu Beginn der Umsetzung haben wir zum Darstellen aller benötigten Features ein 
 Wir haben die Tasks so aufgeteilt, dass sich David eher um das Backend und Noah um das Frontend kümmert. Falls aber eine Hilfestellungen oder sonstige Hilfestellungen benötigt wird, hilft der Andere selbstverständlich aus.
 
 ## Ergebnis
+
+Das Ergebnis ist, nach unserem Erachten, nicht was wir uns vorgestellt hatten. Es kamen mehr Probleme auf als erwartet.Das liegt vor allem daran, dass wir uns für Angular (Type Script) und Django (Python) als Frameworks entschieden haben, um etwas neues zu lernen. Ich denke, wenn wir mit ASP.Net gearbeitet haben, mit welchem wir beide viel Erfahrung haben, wären weniger Probleme aufgetreten und wir hätten effizienter Arbeiten können. Im grossen und ganzen sind wir nicht unzufrieden mit dem Resultat. Doch es ist definitiv nicht so weit wie erhofft und ähnelt eher einen PoC als einem fertigen Produkt.

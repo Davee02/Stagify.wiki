@@ -6,3 +6,4 @@
 - Python 3.9 Docs: https://docs.python.org/3.9/
 - Angular Docs: https://angular.io/docs
 - Sämtliche selbsterstellte Diagramme: https://diagrams.net
+- Emails versenden im Backend: https://stagifyapp.azurewebsites.net/

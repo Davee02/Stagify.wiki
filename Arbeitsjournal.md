@@ -55,3 +55,11 @@
 - Alle restlichen REST-Endpoints im Backend erstellt
 - Tests im Backend erstellt
 - Weiterarbeit im Frontend (Home-Page, Registrierung & Login, User-Page)
+
+## Letze Woche
+
+- PA-Dokumentation fertiggestellt
+- Weiterarbeit im Frontend (User-Page, Artist-Page, Ticket kaufen)
+- Versenden von Emails vom Backend
+- Code Formatter hinzugefügt
+- Prüfen von Code Formatierung im CI Build

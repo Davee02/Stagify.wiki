@@ -12,6 +12,8 @@ Stagify besteht aus mehreren Teilsystemen.
 Der reguläre User interagiert ausschliesslich über das Web-Frontend mit dem System. Das Frontend wiederum kommuniziert über eine REST-API mit dem Backend, das auf Microsoft Azure gehostet wird. Auch die Datenbank, die vom Backend für das Speichern und Abrufen benötigt wird, läuft auf Azure. Weiter verwenden wir noch weitere Azure-Services, um beispielsweise Bilder abzuspeichern oder um Videos zu streamen.
 Der Stagify-Administrator hat direkten Zugriff auf das Backend. Er kann beispielsweise die Datenbank migrieren oder zusätzliche Umgebungsvariablen setzen.
 
+Im folgenden Diagramm sind die verschiedenen Teilsysteme als individuelle Boxen dargestellt. Änderungen an unserer eigenen Applikation müssen gemacht werden, wenn sich die Datenbank oder einer der Azure Services ändert. Ausserdem muss das Frontend angepasst werden wenn wir etwas an unserer Backend-API ändern.
+
 ![Diagramm mit Teilsystemen](https://user-images.githubusercontent.com/33126037/103178478-5fcb3280-4883-11eb-8e5b-595ecc9475ae.png)
 
 **Hinweis**: Welche Azure Services genau verwendet werden wird im nächsten Abschnitt "Tools & Technologien" erläutert.

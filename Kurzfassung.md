@@ -9,6 +9,6 @@ Im ersten Unterricht des Moduls hatten wir für die Ideensuche Zeit. Dabei entst
 
 Wir haben uns entschieden, Github als zentralen Ort für unser Projekt zu nutzen. Einerseits nutzen wir das gehostete Git-Repository, andererseits die Actions, um einfache und konfigurierbare CI- und CD-Pipelines zu haben, das Kanban-Board für das Organisieren von unseren Tasks und das Wiki für unsere Dokumentation.
 Zu Beginn der Umsetzung haben wir zum Darstellen aller benötigten Features ein Use-Case-Diagramm erstellt und daraus dann unser Backlog erstellt. Für das Frontend haben wir Mockups erstellt. Alle verwendeten Tools und Technologien sind [[im Teil "Konzepte"|Konzepte]] der Dokumentation zu finden.
-Wir haben die Tasks so aufgeteilt, dass sich David eher um das Backend und Noah um das Frontend kümmert. Falls aber einer Hilfestellungen oder sonstige Hilfestellungen benötigt hilft der Andere selbstverständlich aus.
+Wir haben die Tasks so aufgeteilt, dass sich David eher um das Backend und Noah um das Frontend kümmert. Falls aber eine Hilfestellungen oder sonstige Hilfestellungen benötigt wird, hilft der Andere selbstverständlich aus.
 
 ## Ergebnis
